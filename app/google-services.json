@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "647075201698",
+    "project_id": "filrouge-1b672",
+    "storage_bucket": "filrouge-1b672.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:647075201698:android:1ec9e5b1e23ddaa8a34dfb",
+        "android_client_info": {
+          "package_name": "edu.polytech.filrouge_tp3"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyALBPhza8vj8h_4f2ipLmkV4aYlzzVXrJ8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

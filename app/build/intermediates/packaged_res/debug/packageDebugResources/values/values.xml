@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="blue">#0080ff</color>
+    <color name="green">#008000</color>
+    <color name="indigo">#4b0082</color>
+    <color name="orange">#ff8000</color>
+    <color name="purple">#C54DFB</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="red">#F44336</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="yellow">#FFFF00</color>
+    <string name="MainFragment_content">this app automatically inflates by Android system because this Fragment is static</string>
+    <string name="PICTURE_PRAM_NAME">picture_param_name</string>
+    <string name="Screen1Fragment_label">Main Fragment</string>
+    <string name="app_name">Fil rouge vide</string>
+    <string name="character">valorantCharacter</string>
+    <string name="characterlist">characterList</string>
+    <string name="content2">Je choisis ici les parsonnages que je veux afficher en fonction de leur note</string>
+    <string name="content6">awsome team</string>
+    <string name="data">data</string>
+    <string name="filtervalue">filterValue</string>
+    <string name="gcm_defaultSenderId" translatable="false">647075201698</string>
+    <string name="google_api_key" translatable="false">AIzaSyALBPhza8vj8h_4f2ipLmkV4aYlzzVXrJ8</string>
+    <string name="google_app_id" translatable="false">1:647075201698:android:1ec9e5b1e23ddaa8a34dfb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyALBPhza8vj8h_4f2ipLmkV4aYlzzVXrJ8</string>
+    <string name="google_storage_bucket" translatable="false">filrouge-1b672.firebasestorage.app</string>
+    <string name="index">index</string>
+    <string name="language">french</string>
+    <string name="msg_token_fmt">Voici le token FCM : %1$s</string>
+    <string name="picture_channel">picture_channel</string>
+    <string name="project_id" translatable="false">filrouge-1b672</string>
+    <string name="seekbarvalue">seekBarValue</string>
+    <string name="size">size</string>
+    <string name="tanquinstate">tanquinstate</string>
+    <style name="MenuImage" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">10%</item>
+    </style>
+    <style name="RoundedImage" parent="ShapeAppearance.MaterialComponents.SmallComponent">
+        <item name="cornerSize">50%</item>
+    </style>
+    <style name="Theme.EvalPokemon" parent="Theme.Material3.Light.NoActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        
+    </style>
+</resources>
